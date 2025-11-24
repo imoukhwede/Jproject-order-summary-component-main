@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root {
+    --clr-pale-blue: hsl(225, 100%, 94%);
+    --clr-Bright-blue: hsl(245, 75%, 52%);
+    --clr-Very-pale-blue: hsl(225, 100%, 98%);
+    --clr-Desaturated-blue: hsl(224, 23%, 55%);
+    --clr-Dark-blue: hsl(223, 47%, 23%);
+
+    --fw-700: 700;
+    --fw-500: 500;
+    --fw-900: 900;
+
+    --fs-body: 16px;
+
+    --ff-main: "Red Hat Display", sans-serif;
+}
+
+/* text style */
+.container {
+    font-size: var(--fs-body);
+    font-family: var(--ff-main);
+    line-height: 1.5;
+}
+
+.title {
+    font-size: 1.75rem;
+    color: var(--clr-Dark-blue);
+    font-weight: var(--fw-900);
+    margin-bottom: 1.25rem;
+}
+
+.annual {
+    color: var(--clr-Dark-blue);
+    font-weight: var(--fw-900);
+    font-size: var(--fs-body);
+}
+
+.paragraph {
+    color: var(--clr-Desaturated-blue);
+}
+
+.amount {
+    color: var(--clr-Desaturated-blue);
+    /* font-size: 1.25rem; */
+    font-weight: var(--fw-500);
+    
+}
+
+.order {
+    color: var(--clr-Desaturated-blue);
+}
+
+.link {
+    margin-left: 4rem;
+    font-size: .9rem;
+    font-weight: var(--fw-700);
+    color: var(--clr-Bright-blue);
+}
+
+/* layout */
+body {
+    background-image: url(../images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    /* background-attachment: fixed; */
+    background-size: 100% 100%;
+}
+.main-container {
+    display: grid;
+    place-items: center;
+    height: 140dvh;
+}
+
+.container {
+    border-radius: 1.25rem;
+    max-width: 450px;
+    text-align: center;
+    background-color: #ffff;   
+    border: 1px solid var(--clr-pale-blue);
+}
+
+.image-pic {
+    border-top-left-radius: 1.25rem;
+    border-top-right-radius: 1.25rem;
+    /* margin-bottom: .5rem; */
+}
+
+.price {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 25px;
+    background-color: var(--clr-Very-pale-blue);
+    border-radius: .8rem;
+    width: 100%;
+    margin: 1.2rem 0;
+}
+
+.content {
+    padding: 2.5rem 2.8rem;
+}
+
+.payment {
+    text-align: center;
+    padding: 15.5px;
+    border: none;
+    border-radius: .8rem;
+    background-color: var(--clr-Bright-blue);
+    width: 100%;
+    color: #ffff;
+    font-weight: var(--fw-700);
+    margin: 1.1rem 0;
+    font-size: 1rem;
+   /* box-shadow: 10px var(--clr-Very-pale-blue); */
+   cursor: pointer;
+}
+
+.order {
+    margin: .8rem 0;
+    text-decoration: none;
+    color: var(--clr-Desaturated-blue);
+    font-weight: var(--fw-700);
+}
+
+/* active links */
+.link:hover {
+    color: var(--clr-Desaturated-blue);
+}
+
+.payment:hover {
+    background-color: var(--clr-Desaturated-blue);
+
+}
+
+.order:hover {
+    color: var(--clr-Dark-blue);
+}
+
+@media (max-width: 500px) {
+    .container {
+        max-width: 450px;
+        /* margin: 3rem 1.5rem; */
+        padding: 0 2rem;
+    }
+
+    .main-container {
+        height: 100dvh;
+    }
+}
